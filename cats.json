@@ -1,0 +1,145 @@
+{
+  "Cloud": {
+    "img": "pics/cloud.jpg",
+    "thumb": "pics/cloud.jpg",
+    "species": "Street cat",
+    "age": "2 years and 4 months",
+	"sex": "Male",
+	"color": "Grey and white",
+    "birthday": "~ 01 May 2023",
+	"health": "Vaccinated",
+    "story": "We found him close to the road and we adopted him, he was dumped with 6 more babies brother and sisters cats."
+  },
+  "Oreo": {
+    "img": "pics/oreo.png",
+    "thumb": "pics/oreo.png",
+    "species": "Street cat",
+    "age": "2 years and 4 months",
+	"sex": "Male",
+	"color": "Black with white like biscuits Oreo",
+    "birthday": "~ 01 May 2023",
+	"health": "",
+    "story": "We found him close to the road and we adopted him, he was dumped with 6 more babies brother and sisters cats."
+  },
+  "Dominatrix": {
+    "img": "pics/dominatrix.jpg",
+    "thumb": "pics/dominatrix.jpg",
+    "species": "Street cat",
+    "age": "4 years",
+	"sex": "Female",
+	"color": "Mix of colors",
+    "birthday": "2021",
+	"health": "Vaccinated, Neutering",
+    "story": "Playful and sweet."
+  },
+  "Scar": {
+    "img": "pics/scar.jpg",
+    "thumb": "pics/scar.jpg",
+    "species": "Street cat",
+    "age": "2 years",
+	"sex": "Female",
+	"color": "Mix of colors",
+    "birthday": "2023",
+	"health": "Vaccinated, Neutering",
+    "story": "Playful and sweet."
+  },
+  "Inky": {
+    "img": "pics/inky.jpg",
+    "thumb": "pics/inky.jpg",
+    "species": "Street cat",
+    "age": "1 year and 4 months",
+	"sex": "Male",
+	"color": "Black",
+    "birthday": "~ May 2024",
+	"health": "Vaccinated, Castrated, Wiggle",
+    "story": "Playful and sweet. He is neighbor cat and he love to leave with us."
+  },
+  "Luna": {
+    "img": "pics/luna.jpg",
+    "thumb": "pics/luna.jpg",
+    "species": "Street cat",
+    "age": "1 year and 3 months",
+	"sex": "Female",
+	"color": "Mix of colors",
+    "birthday": "~ 05 July 2024",
+	"health": "Vaccinated, Neutering",
+    "story": "Playful and sweet."
+  },
+  "Fanta - Mom": {
+    "img": "pics/fanta.jpg",
+    "thumb": "pics/fanta.jpg",
+    "species": "Street cat",
+	"sex": "Female",
+	"color": "Yellow and white",
+    "age": "2 years and 4 months",
+    "birthday": "~ 01 May 2023",
+	"health": "Vaccinated, Neutering",
+    "story": "We found her close to the road and we adopted him, he was dumped with 6 more babies brother and sisters cats."
+  },
+  "Dave": {
+    "img": "pics/demon.jpg",
+    "thumb": "pics/demon.jpg",
+    "species": "Street cat",
+    "age": "~ 2 years",
+	"sex": "Male",
+	"color": "Black",
+    "birthday": "",
+	"health": "",
+    "story": "Pure evil..."
+  },
+  "NoName1": {
+    "img": "pics/noname1.jpg",
+    "thumb": "pics/noname1.jpg",
+    "species": "Street cat",
+    "age": "~ 6 months",
+	"sex": "Male",
+	"color": "Yellow",
+    "birthday": "19 Aprile 2025",
+	"health": "",
+    "story": "Playful and sweet."
+  },
+  "Tom": {
+    "img": "pics/tom.jpg",
+    "thumb": "pics/tom.jpg",
+    "species": "Street cat",
+    "age": "~ 5 years",
+	"sex": "Male",
+	"color": "Yellow and white",
+    "birthday": "",
+	"health": "",
+    "story": ""
+  },
+  "Zeus": {
+    "img": "pics/noname3.jpg",
+    "thumb": "pics/noname3.jpg",
+    "species": "Street cat",
+    "age": "2 year and 4 months",
+	"sex": "Male",
+	"color": "Yellow and white",
+    "birthday": "~ 01 May 2023",
+	"health": "",
+    "story": "We found him close to the road and we adopted him, he was dumped with 6 more babies brother and sisters cats."
+  },
+  "NoName4": {
+    "img": "pics/noname4.jpg",
+    "thumb": "pics/noname4.jpg",
+    "species": "Street cat",
+    "age": "~ 6 months",
+	"sex": "Male",
+	"color": "Yellow",
+    "birthday": "19 Aprile 2025",
+	"health": "",
+    "story": "Playful and sweet."
+  },
+  "NoName5": {
+    "img": "pics/noname5.jpg",
+    "thumb": "pics/noname5.jpg",
+    "species": "Street cat",
+    "age": "~ 6 months",
+	"sex": "Male",
+	"color": "Yellow",
+    "birthday": "19 Aprile 2025",
+	"health": "",
+    "story": "Playful and sweet."
+  }
+}

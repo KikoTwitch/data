@@ -1,0 +1,53 @@
+{
+  "Outside Right Feeder": {
+    "thumb": "pics/trix.png",
+    "img": "pics/trix.png",
+    "description": "This feeder provides dry food for the cats. It can be triggered remotely via Bits donation.",
+    "bits": "50 bits per 1 dose dry food, 100 bits for 2 doses dry food and so on.",
+	"location": "This feeder is located in outside house.",
+	"example":"pics/examplenormalfeed.png",
+    "subs": "Working with Subscriptions",
+	"subuse":"1 free feed per 24h. -> type in chat: !f, !breakfast, !lunch, !dinner",
+	"balance":"When you use Bits in our channel you have equals balance points !balance and you can use this feeder with balance points too."
+  },
+  "Outside Left Feeder": {
+    "thumb": "pics/trix.png",
+    "img": "pics/trix.png",
+    "description": "This feeder offers cleaner, tastier dry food, completely grain-free.",
+    "bits": "100 bits per 1 dose dry food, 200 bits for 2 doses dry food and so on... and add our heart icon after bits",
+    "location": "This feeder is located in outside house.",
+	"example":"pics/exampleoutsidefeeder.png"
+  },
+  "Inside Feeder": {
+    "thumb": "pics/honeyguard.png",
+    "img": "pics/honeyguard.png",
+    "description": "This feeder offers cleaner, tastier dry food, completely grain-free.",
+    "bits": "101 bits per 1 dose",
+    "location": "Inside in our house room.",
+	"example":"pics/insidefeederexample.png"
+  },
+  "Chicken Feeder": {
+    "thumb": "pics/chickenf.png",
+    "img": "pics/chickenf.png",
+    "description": "A special feeder filled with a mix of 20 seeds that chickens absolutely love!",
+    "bits": "50 bits per 1 dose mix seeds, 100 bits for 2 doses dry food and so on... and add our chiken icon after bits",
+    "location": "This feeder is located in our garden with the chickens.",
+	"example":"pics/examplechickenfeed2.png"
+  },
+  "Dog Feeder ( Elsa )": {
+    "thumb": "pics/trix.png",
+    "img": "pics/trix.png",
+    "description": "This feeder provides delicious dry food for our dog, Elsa.",
+    "bits": "50 bits per 1 dose dry food, 100 bits for 2 doses dry food and so on... and add our dog icon after bits ( garden8Elsa )",
+    "location": "This feeder is located with our dog Elsa near to our chickens he is our protection.",
+	"example":"pics/exampledogfeed.png"
+  },
+  "Wet Feeder": {
+    "thumb": "pics/petlibro.jpg",
+    "img": "pics/petlibro.jpg",
+    "description": "Automatic wet feeder that opens daily at 20:00 EEST.",
+    "bits": "No Bits require.",
+    "location": "Inside in our house room."
+  }
+}
+
