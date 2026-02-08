@@ -27,8 +27,8 @@
 	"example":"pics/insidefeederexample.png"
   },
   "Chicken Feeder": {
-    "thumb": "pics/chickenf.png",
-    "img": "pics/chickenf.png",
+    "thumb": "pics/trix.png",
+    "img": "pics/trix.png",
     "description": "A special feeder filled with a mix of 20 seeds that chickens absolutely love!",
     "bits": "50 bits per 1 dose mix seeds, 100 bits for 2 doses dry food and so on... and add our chiken icon after bits",
     "location": "This feeder is located in our garden with the chickens.",
@@ -50,4 +50,5 @@
     "location": "Inside in our house room."
   }
 }
+
 
