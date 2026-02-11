@@ -52,7 +52,7 @@
     "color": "Black",
     "birthday": "05 May 2024",
     "health": "Vaccinated, Castrated, Wiggle",
-    "story": "Playful and sweet. He is neighbor cat and he love to leave with us."
+    "story": "Playful and sweet. He is neighbor cat and he love to live with us."
   },
   "Luna": {
     "img": "pics/luna.jpg",
@@ -154,4 +154,5 @@
     "story": ""
   }
 }
+
 
