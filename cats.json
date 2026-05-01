@@ -7,7 +7,7 @@
     "sex": "Male",
     "color": "Grey and white",
     "birthday": "01 May 2023",
-    "health": "Vaccinated",
+    "health": "Vaccinated, Castrated",
     "story": "We found him close to the road and we adopted him, he was dumped with 6 more babies brother and sisters cats."
   },
   "Oreo": {
@@ -18,7 +18,7 @@
     "sex": "Male",
     "color": "Black with white like biscuits Oreo",
     "birthday": "01 May 2023",
-    "health": "",
+    "health": "Vaccinated, Castrated",
     "story": "We found him close to the road and we adopted him, he was dumped with 6 more babies brother and sisters cats."
   },
   "Dominatrix": {
@@ -84,7 +84,7 @@
     "sex": "Male",
     "color": "Black",
     "birthday": "10 September 2024",
-    "health": "",
+    "health": "Vaccinated, Castrated",
     "story": "Pure evil..."
   },
   "NoName1": {
@@ -106,7 +106,7 @@
     "sex": "Male",
     "color": "Yellow and white",
     "birthday": "01 April 2020",
-    "health": "",
+    "health": "Vaccinated, Castrated",
     "story": ""
   },
   "Zeus": {
@@ -117,7 +117,7 @@
     "sex": "Male",
     "color": "Yellow and white",
     "birthday": "01 May 2023",
-    "health": "",
+    "health": "Vaccinated, Castrated",
     "story": "We found him close to the road and we adopted him, he was dumped with 6 more babies brother and sisters cats."
   },
   "NoName4": {
@@ -150,7 +150,7 @@
     "sex": "Male",
     "color": "Dark and White",
     "birthday": "15 October 2025",
-    "health": "Good",
+    "health": "Vaccinated, Castrated",
     "story": ""
   }
 }
